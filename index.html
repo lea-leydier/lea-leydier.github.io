@@ -21,7 +21,7 @@
   <link rel="canonical" href="https://lea-leydier.fr/">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="48x48" href="favicon.png">
-  <link rel="stylesheet" href="styles.css?v=1.26">
+  <link rel="stylesheet" href="styles.css?v=1.27">
   <script src="script.js?v=1.2" defer></script>
   <script type="application/ld+json">
   {
@@ -106,8 +106,12 @@
         </div>
 
         <div class="cta-group">
-          <a href="#buy" class="btn-primary">Commander en ligne</a>
-          <a href="#librairies" class="btn-secondary">Librairies</a>
+          <a href="#buy" class="btn-primary">
+            <span>Commander en ligne</span>
+          </a>
+          <a href="#librairies" class="btn-secondary">
+            <span>Librairies</span>
+          </a>
         </div>
       </div>
     </section>
@@ -256,7 +260,7 @@
         <div class="media-grid">
           <a class="card" target="_blank" href="https://www.seneweb.com/fr/news/Culture/lea-leydier-les-candidats-a-lemigration-portent-le-poids-de-dettes-morales-envers-leurs-proches_n_999002352.html">
             <article class="video-card">
-              <div class="thumbnail-wrapper light" style="--image:url(presse/seneweb.png)">
+              <div class="thumbnail-wrapper light" style="--image:url(presse/seneweb.png?v=1.2)">
               </div>
               <div class="video-info">
                 <span class="media-source">SENEWEB</span>
@@ -495,7 +499,8 @@
               <rect width="1" height="2" x="0" fill="#002395" />
               <rect width="1" height="2" x="1" fill="#ffffff" />
               <rect width="1" height="2" x="2" fill="#ed2939" />
-            </svg>Cliquez ici pour commander
+            </svg>
+            <span>Cliquez ici pour commander</span>
           </a>
           <p class="note">⚠️ Choisissez "<strong>Commander sans inscription (en tant qu'invité)</strong>" afin d'éviter la création involontaire d'un compte auteur.</p>
           <hr />
@@ -503,11 +508,12 @@
           
           <a title="Bientôt disponible" href="#" onclick="showModal('Bientôt disponible'); return false;" target="_blank" rel="noopener" class="btn-primary btn-buy">
             <svg xmlns="http://w3.org" viewBox="0 0 3 2" width="20" height="14" aria-hidden="true">
-  <rect width="1" height="2" x="0" fill="#00853f" />
-  <rect width="1" height="2" x="1" fill="#fdef42" />
-  <rect width="1" height="2" x="2" fill="#e31b23" />
-  <polygon points="1.5,0.68 1.572,0.901 1.804,0.901 1.616,1.038 1.688,1.259 1.5,1.122 1.312,1.259 1.384,1.038 1.196,0.901 1.428,0.901" fill="#00853f" />
-</svg>Cliquez ici pour commander
+              <rect width="1" height="2" x="0" fill="#00853f" />
+              <rect width="1" height="2" x="1" fill="#fdef42" />
+              <rect width="1" height="2" x="2" fill="#e31b23" />
+              <polygon points="1.5,0.68 1.572,0.901 1.804,0.901 1.616,1.038 1.688,1.259 1.5,1.122 1.312,1.259 1.384,1.038 1.196,0.901 1.428,0.901" fill="#00853f" />
+            </svg>
+            <span>Cliquez ici pour commander</span>
           </a>
         </div>
       </div>
@@ -517,7 +523,15 @@
       <div class="container">
         <div class="section-header">
           <h2>Contact</h2>
-          <p>Pour toute question, demande presse ou prise de contact, vous pouvez m'écrire à <span id="contact-auteur"></span>.</p>
+          <p class="email">Pour toute question, demande presse ou prise de contact, vous pouvez m'écrire à <span id="contact-auteur"></span>.</p>
+          <p class="social-links">
+            <a href="https://youtube.com/@lea-leydier" target="_blank" rel="noopener noreferrer" aria-label="Chaîne YouTube">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                    <rect x="2" y="5" width="20" height="14" rx="4" ry="4" fill="#8c5a32"></rect>
+                    <polygon points="10 9 15 12 10 15 10 9" fill="#ffffff"></polygon>
+                </svg>Ma chaîne YouTube
+            </a>
+          </p>
         </div>
       </div>
     </section>

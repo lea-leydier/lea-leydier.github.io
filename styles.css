@@ -107,8 +107,41 @@ a.ext-link:hover,
   color: var(--primary-hover);
 }
 
+#contact .section-header {
+  margin-top: -5px;
+}
+
 #contact-auteur {
   white-space: nowrap;
+}
+
+p.email {
+   margin-bottom: 65px;
+}
+
+p.social-links {
+  line-height: 28.5px;
+  margin-bottom: -90px;
+}
+
+p.social-links a {
+  display: inline-block;
+  color: #8c5a32;
+  transition: opacity 0.2s;
+  opacity : 1
+}
+
+p.social-links a:hover {
+  opacity: 0.7;
+}
+
+p.social-links svg {
+  margin-right: 5px;
+  vertical-align: bottom;
+}
+
+p.social-links a {
+  text-decoration: none;
 }
 
 .nav-cta {
@@ -410,7 +443,6 @@ a.card {
 
 .thumbnail-wrapper.light {
   background: var(--image) center / contain no-repeat;
-  background-color: var(--bg-warm);
 }
 
 .thumbnail-label {
@@ -544,6 +576,15 @@ a.card {
   border-color: #eeeeee25;
   border-bottom: none;
   height: 1px;
+}
+
+@-moz-document url-prefix() {
+  .btn-primary span,
+  .btn-secondary span,
+  .buy-banner a span {
+    display: inline-block;
+    transform: translateY(-1px);
+  }
 }
 
 .modal {
