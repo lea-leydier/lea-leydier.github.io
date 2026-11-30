@@ -147,7 +147,7 @@ p.social-links a {
 .nav-cta {
   background: var(--primary-amber);
   color: #fff !important;
-  padding: 0.55rem 1.2rem;
+  padding: 0.50rem 1.2rem 0.55rem 1.2rem;
   border-radius: 6px;
 }
 
