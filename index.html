@@ -21,8 +21,7 @@
   <link rel="canonical" href="https://lea-leydier.fr/">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="48x48" href="favicon.png">
-  <link rel="stylesheet" href="styles.css?v=1.28">
-  <script src="script.js?v=1.2" defer></script>
+  <link rel="stylesheet" href="styles.css?v=1.3">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -59,6 +58,7 @@
     ]
   }
   </script>
+  <script defer src="script.js?v=1.3"></script>
   <script defer src="https://data.media-horizon.fr/data.js" data-id="97241dbe-e8de-41cd-855c-b505584d1681"></script>
   <script defer src="https://data.media-horizon.fr/ui.js" data-id="97241dbe-e8de-41cd-855c-b505584d1681"></script>
   <title>L'IMMIGRÉ Modou-Modou — Léa Leydier</title>
@@ -67,14 +67,14 @@
 
   <header>
     <nav class="navbar">
-      <a href="#" class="logo">L'IMMIGRÉ <span>Modou-Modou</span></a>
+      <a data-ev="Click" data-ev-type="Lien interne (page)" data-ev-section="Haut de page" data-ev-target="Racine" href="#" class="logo">L'IMMIGRÉ <span>Modou-Modou</span></a>
       <button class="burger" id="burgerBtn" aria-controls="navLinks" aria-expanded="false" aria-label="Menu">☰</button>
       <ul class="nav-links" id="navLinks">
-        <li><a href="#livre">Le Livre</a></li>
-        <li><a href="#auteure">L'Auteure</a></li>
-        <li><a href="#presse">Revue de Presse</a></li>
-        <li><a href="#librairies">Librairies</a></li>
-        <li><a href="#buy" class="nav-cta">Commander (17,99 €)</a></li>
+        <li><a data-ev="Click" data-ev-type="Lien interne (page)" data-ev-section="Haut de page" data-ev-target="Le Livre" href="#livre">Le Livre</a></li>
+        <li><a data-ev="Click" data-ev-type="Lien interne (page)" data-ev-section="Haut de page" data-ev-target="L'Auteure" href="#auteure">L'Auteure</a></li>
+        <li><a data-ev="Click" data-ev-type="Lien interne (page)" data-ev-section="Haut de page" data-ev-target="Revue de Presse" href="#presse">Revue de Presse</a></li>
+        <li><a data-ev="Click" data-ev-type="Lien interne (page)" data-ev-section="Haut de page" data-ev-target="Librairies" href="#librairies">Librairies</a></li>
+        <li><a data-ev="Click" data-ev-type="Lien interne (page)" data-ev-section="Haut de page" data-ev-target="Commander" href="#buy" class="nav-cta">Commander (17,99 €)</a></li>
       </ul>
     </nav>
   </header>
@@ -108,10 +108,10 @@
         </div>
 
         <div class="cta-group">
-          <a href="#buy" class="btn-primary">
+          <a data-ev="Click" data-ev-type="Lien interne (page)" data-ev-section="Le livre" data-ev-target="Commander" href="#buy" class="btn-primary">
             <span>Commander en ligne</span>
           </a>
-          <a href="#librairies" class="btn-secondary">
+          <a data-ev="Click" data-ev-type="Lien interne (page)" data-ev-section="Le livre" data-ev-target="Librairies" href="#librairies" class="btn-secondary">
             <span>Librairies</span>
           </a>
         </div>
@@ -125,7 +125,7 @@
           <div class="author-bio">
             <h2>
               Léa LEYDIER
-              <a href="#contact" title="Contacter l'auteure" class="ext-link" aria-label="Aller à la rubrique contact">
+              <a data-ev="Click" data-ev-type="Lien interne (page)" data-ev-section="L'Auteure" data-ev-target="Contact" href="#contact" title="Contacter l'auteure" class="ext-link" aria-label="Aller à la rubrique contact">
                 <svg xmlns="http://w3.org" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: -3px; margin-right: 6px;">
                   <rect width="20" height="16" x="2" y="4" rx="2"/>
                   <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
@@ -158,7 +158,7 @@
         </h3>
         
         <div class="media-grid">
-          <article class="video-card" onclick="openVideo('https://www.youtube.com/embed/op0x1WYTqk8')">
+          <article class="video-card" onclick="openVideo('KENKELIBAA', 'https://www.youtube.com/embed/op0x1WYTqk8')">
             <div class="thumbnail-wrapper cover" style="--image:url(presse/kenkelibaa.jpg)">
               <div class="play-btn">▶</div>
             </div>
@@ -169,7 +169,7 @@
             </div>
           </article>
 
-          <article class="video-card" onclick="openVideo('https://www.youtube.com/embed/MTs-CZUwiUY')">
+          <article class="video-card" onclick="openVideo('Les Saveurs de l'Écriture', 'https://www.youtube.com/embed/MTs-CZUwiUY')">
             <div class="thumbnail-wrapper cover" style="--image:url(presse/les-saveurs-de-l-ecriture.jpg)">
               <div class="play-btn">▶</div>
             </div>
@@ -180,7 +180,7 @@
             </div>
           </article>
 
-          <article class="video-card" onclick="openVideo('https://www.youtube.com/embed/oXu3vPTCXzg')">
+          <article class="video-card" onclick="openVideo('BLOC INFO (Wolof)', 'https://www.youtube.com/embed/oXu3vPTCXzg')">
             <div class="thumbnail-wrapper" style="--image:url(presse/bloc-info.jpg)">
               <div class="play-btn">▶</div>
             </div>
@@ -191,7 +191,7 @@
             </div>
           </article>
           
-          <article class="video-card" onclick="openVideo('')">
+          <article class="video-card" onclick="openVideo('BLOC INFO (Français)')">
             <div class="thumbnail-wrapper" style="--image:url(presse/bloc-info.jpg)">
               <span class="thumbnail-label right">Replay indisponible</span>
             </div>
@@ -202,7 +202,7 @@
             </div>
           </article>
           
-          <article class="video-card" onclick="openVideo('https://www.youtube.com/embed/oIBFh1ULzqw')">
+          <article class="video-card" onclick="openVideo('PSF Prime', 'https://www.youtube.com/embed/oIBFh1ULzqw')">
             <div class="thumbnail-wrapper cover" style="--image:url(presse/psf-prime.png)">
               <div class="play-btn">▶</div>
             </div>
@@ -213,7 +213,7 @@
             </div>
           </article>
           
-          <article class="video-card" onclick="openVideo('https://www.youtube.com/embed/v7XXRrigxJ4', 2133)">
+          <article class="video-card" onclick="openVideo(''Mi-Journée (Wolof)', 'https://www.youtube.com/embed/v7XXRrigxJ4', 2133)">
             <div class="thumbnail-wrapper" style="--image:url(presse/mi-journee.jpg)">
               <div class="play-btn">▶</div>
             </div>
@@ -224,7 +224,7 @@
             </div>
           </article>
           
-          <article class="video-card" onclick="openVideo('https://www.youtube.com/embed/QJ_vI7kkuIA', 2118)">
+          <article class="video-card" onclick="openVideo('Mi-Journée (Français)', 'https://www.youtube.com/embed/QJ_vI7kkuIA', 2118)">
             <div class="thumbnail-wrapper" style="--image:url(presse/mi-journee.jpg)">
               <div class="play-btn">▶</div>
             </div>
@@ -235,7 +235,7 @@
             </div>
           </article>
           
-          <article class="video-card" onclick="openVideo('https://www.youtube.com/embed/SL_9HO0RZd0')">
+          <article class="video-card" onclick="openVideo('SUBATEL', 'https://www.youtube.com/embed/SL_9HO0RZd0')">
             <div class="thumbnail-wrapper cover" style="--image:url(presse/subatel.png)">
               <!-- <span class="thumbnail-label right">Replay indisponible</span> -->
               <div class="play-btn">▶</div>
@@ -260,7 +260,7 @@
         </h3>
         
         <div class="media-grid">
-          <a class="card" target="_blank" href="https://www.seneweb.com/fr/news/Culture/lea-leydier-les-candidats-a-lemigration-portent-le-poids-de-dettes-morales-envers-leurs-proches_n_999002352.html">
+          <a data-ev="Click" data-ev-type="Presse Écrite (lien)" data-ev-section="Revue de Presse" data-ev-target="SENEWEB" target="_blank" href="https://www.seneweb.com/fr/news/Culture/lea-leydier-les-candidats-a-lemigration-portent-le-poids-de-dettes-morales-envers-leurs-proches_n_999002352.html" class="card">
             <article class="video-card">
               <div class="thumbnail-wrapper light" style="--image:url(presse/seneweb.png?v=1.2)">
               </div>
@@ -272,7 +272,7 @@
             </article>
           </a>
 
-          <a class="card" target="_blank" href="https://ledakarois.sn/article/lea-leydier-les-candidats-a-l-emigration-portent-le-poids-de-dettes-morales-envers-leurs-proches">
+          <a data-ev="Click" data-ev-type="Presse Écrite (lien)" data-ev-section="Revue de Presse" data-ev-target="LE DAKAROIS" target="_blank" href="https://ledakarois.sn/article/lea-leydier-les-candidats-a-l-emigration-portent-le-poids-de-dettes-morales-envers-leurs-proches" class="card">
             <article class="video-card">
               <div class="thumbnail-wrapper light"  style="--image:url(presse/ledakarois.png)">
               </div>
@@ -284,12 +284,12 @@
             </article>
           </a>
 
-          <a class="card" target="_blank" href="https://www.vipeoples.net/Lea-Leydier-Les-candidats-a-l-emigration-portent-le-poids-de-dettes-morales-envers-leurs-proches_a185438.html">
+          <a data-ev="Click" data-ev-type="Presse Écrite (lien)" data-ev-section="Revue de Presse" data-ev-target="VIPEOPLES.NET" target="_blank" href="https://www.vipeoples.net/Lea-Leydier-Les-candidats-a-l-emigration-portent-le-poids-de-dettes-morales-envers-leurs-proches_a185438.html" class="card">
             <article class="video-card">
               <div class="thumbnail-wrapper light"  style="--image:url(presse/vipeoples.png)">
               </div>
               <div class="video-info">
-                <span class="media-source">VIPEOPLES.nET</span>
+                <span class="media-source">VIPEOPLES.NET</span>
                 <h3>Interview de Léa LEYDIER - L'IMMIGRÉ Modou-Modou</h3>
                 <p>Publié le Dimanche 01 Novembre 2026</p>
               </div>
@@ -486,7 +486,7 @@
           </div>
           
         </div>
-        <p style="margin-top: 15px;">L'ouvrage est distribué sur le continent africain par <a class="ext-link" target="_blank" href="https://moukat-distribution.com/">Moukat distribution</a>.<br />La disponibilité dans la sous-région est prévue à très brève échéance.<br /><em>Le Bénin et le Cameroun sont actuellement en cours d'approvisionnement.</em></p>
+        <p style="margin-top: 15px;">L'ouvrage est distribué sur le continent africain par <a data-ev="Click" data-ev-type="Lien externe" data-ev-section="Librairies" data-ev-target="Moukat" target="_blank" href="https://moukat-distribution.com/" class="ext-link">Moukat distribution</a>.<br />La disponibilité dans la sous-région est prévue à très brève échéance.<br /><em>Le Bénin et le Cameroun sont actuellement en cours d'approvisionnement.</em></p>
        
       </div>
     </section>
@@ -496,7 +496,7 @@
         <div class="buy-banner">
           <h2>Commander en ligne «&nbsp;L'IMMIGRÉ <em>Modou-Modou</em>&nbsp;»</h2>
           <p>• Disponible en France au tarif de <strong>17,99 €</strong> sur la librairie en ligne <b>Bookelis</b>.</p>
-          <a href="https://livres.bookelis.com/romans/82018-L-rsquo-IMMIGRE-Modou-Modou.html" target="_blank" rel="noopener" class="btn-primary btn-buy fr">
+          <a data-ev="Click" data-ev-type="Lien externe" data-ev-section="Commander" data-ev-target="Bookelis" href="https://livres.bookelis.com/romans/82018-L-rsquo-IMMIGRE-Modou-Modou.html" target="_blank" rel="noopener" class="btn-primary btn-buy fr">
             <svg xmlns="http://w3.org" viewBox="0 0 3 2" width="20" height="14" aria-hidden="true">
               <rect width="1" height="2" x="0" fill="#002395" />
               <rect width="1" height="2" x="1" fill="#ffffff" />
@@ -508,7 +508,7 @@
           <hr />
           <p>• Bientôt disponible au Sénégal au tarif de <strong>10 000 CFA</strong> sur la librairie en ligne <b>Moukat distribution</b>.</p>
           
-          <a title="Bientôt disponible" href="#" onclick="showModal('Bientôt disponible'); return false;" target="_blank" rel="noopener" class="btn-primary btn-buy">
+          <a data-ev="Click" data-ev-type="Lien externe" data-ev-section="Commander" data-ev-target="Moukat" title="Bientôt disponible" href="#" onclick="showModal('Bientôt disponible'); return false;" target="_blank" rel="noopener" class="btn-primary btn-buy">
             <svg xmlns="http://w3.org" viewBox="0 0 3 2" width="20" height="14" aria-hidden="true">
               <rect width="1" height="2" x="0" fill="#00853f" />
               <rect width="1" height="2" x="1" fill="#fdef42" />
@@ -527,7 +527,7 @@
           <h2>Contact</h2>
           <p class="email">Pour toute question, demande presse ou prise de contact, vous pouvez m'écrire à <span id="contact-auteur"></span>.</p>
           <p class="social-links">
-            <a href="https://youtube.com/@lea-leydier" target="_blank" rel="noopener noreferrer" aria-label="Chaîne YouTube">
+            <a data-ev="Click" data-ev-type="Lien externe" data-ev-section="Contact" data-ev-target="YouTube" data-ev="Contact - YouTube" href="https://youtube.com/@lea-leydier" target="_blank" rel="noopener noreferrer" aria-label="Chaîne YouTube">
                 <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
                     <rect x="2" y="5" width="20" height="14" rx="4" ry="4" fill="#8c5a32"></rect>
                     <polygon points="10 9 15 12 10 15 10 9" fill="#ffffff"></polygon>

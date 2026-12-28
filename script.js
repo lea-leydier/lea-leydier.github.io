@@ -7,17 +7,21 @@ function closeMenu() {
   burgerBtn.textContent = '☰';
 }
 
-function openVideo(videoUrl, time) {
+function openVideo(videoName, videoUrl, time) {
   if (!videoUrl) {
     showModal('Vidéo non disponible');
-    return;
   }
-  var src = videoUrl + "?autoplay=1";
-  if (time) {
-    src+= "&start=" + time;
+  else {
+    var src = videoUrl + "?autoplay=1";
+    if (time) {
+      src+= "&start=" + time;
+    }
+    videoFrame.src = src;
+    modal.classList.add('open');
   }
-  videoFrame.src = src;
-  modal.classList.add('open');
+  if (videoName) {
+    window.dataEv?.track('Click', { type: 'Vidéo (lecteur intégré)', section: 'Revue de Presse', target: videoName });
+  }
 }
 
 function closeVideo(e) {
@@ -84,6 +88,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const lien = document.createElement("a");
   lien.href = "mailto:" + email;
   lien.textContent = email;
+  lien.setAttribute("data-ev", "Click");
+  lien.setAttribute("data-ev-type", "Email");
+  lien.setAttribute("data-ev-section", "Contact");
+  lien.setAttribute("data-ev-target", email);
   document.getElementById("contact-auteur").appendChild(lien);
   
 });
